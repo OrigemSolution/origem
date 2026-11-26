@@ -1,4 +1,4 @@
-import {  Container, Flex, Image } from "@mantine/core";
+import { Anchor, Container, Flex, Group, Image } from "@mantine/core";
 import Logo from "../../assets/Origem-02-cropped.png";
 import { ContactModal } from "../modal/ContactModal";
 
@@ -20,7 +20,25 @@ const Header = () => {
 						h={"35px"}
 					/>
 
-					<ContactModal>Let&lsquo;s Talk</ContactModal>
+					<Group gap="xl">
+						<Anchor
+							href="#lms"
+							c="white"
+							fw={500}
+							visibleFrom="sm"
+						>
+							LMS Development
+						</Anchor>
+						<Anchor
+							href="#lms-portfolio"
+							c="white"
+							fw={500}
+							visibleFrom="sm"
+						>
+							Portfolio
+						</Anchor>
+						<ContactModal>Let&lsquo;s Talk</ContactModal>
+					</Group>
 				</Flex>
 			</Container>
 		</div>

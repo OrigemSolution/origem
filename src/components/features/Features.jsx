@@ -16,7 +16,7 @@ export const DATA = [
 		icon: IconCheck,
 		title: "World class products",
 		description:
-			"Our appetite for adventure at Origem has led us in to different spaces where we have created a vast range of products for our very happy customers/clients ",
+			"Our appetite for adventure at Origem has led us in to different spaces where we have created a vast range of products, from apps to learning management systems, for our very happy customers/clients",
 	},
 	{
 		icon: IconCheck,

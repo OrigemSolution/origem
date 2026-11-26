@@ -1,0 +1,138 @@
+.servicesWrapper {
+	padding-top: calc(var(--mantine-spacing-xl) * 3);
+	padding-bottom: calc(var(--mantine-spacing-xl) * 3);
+}
+
+.portfolioWrapper {
+	background: #1a1a1a;
+	padding-top: calc(var(--mantine-spacing-xl) * 3);
+	padding-bottom: calc(var(--mantine-spacing-xl) * 3);
+	scroll-margin-top: 20px;
+}
+
+.eyebrow {
+	text-align: center;
+	letter-spacing: 1px;
+
+	@media (max-width: $mantine-breakpoint-xs) {
+		text-align: left;
+	}
+}
+
+.title {
+	font-weight: 700;
+	margin-bottom: var(--mantine-spacing-md);
+	text-align: center;
+
+	@media (max-width: $mantine-breakpoint-xs) {
+		font-size: rem(28px);
+		text-align: left;
+	}
+}
+
+.description {
+	text-align: center;
+
+	@media (max-width: $mantine-breakpoint-xs) {
+		text-align: left;
+	}
+}
+
+.serviceCard {
+	height: 100%;
+	border: 1px solid #ececec;
+	border-top: 4px solid #f7a73a;
+	transition: transform 150ms ease, box-shadow 150ms ease;
+
+	&:hover {
+		transform: translateY(-4px);
+		box-shadow: var(--mantine-shadow-md);
+	}
+}
+
+.serviceNumber {
+	color: #f7a73a;
+	font-size: rem(28px);
+	line-height: 1;
+}
+
+.projectCard {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	background: #242424;
+	border: 1px solid #333;
+	color: whitesmoke;
+	overflow: hidden;
+	transition: transform 150ms ease, border-color 150ms ease;
+
+	&:hover {
+		transform: translateY(-4px);
+		border-color: #f7a73a;
+	}
+}
+
+.thumbButton {
+	position: relative;
+	display: block;
+	width: 100%;
+	padding: 0;
+	border: 0;
+	background: #fff;
+	cursor: zoom-in;
+	aspect-ratio: 16 / 9;
+	overflow: hidden;
+
+	& img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: top center;
+		transition: transform 300ms ease;
+	}
+
+	&:hover img {
+		transform: scale(1.04);
+	}
+}
+
+.thumbCount {
+	position: absolute;
+	right: 10px;
+	bottom: 10px;
+	background: rgba(26, 26, 26, 0.85);
+	color: #fff;
+	font-size: rem(12px);
+	padding: 4px 10px;
+	border-radius: 999px;
+}
+
+.cardBody {
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+	padding: var(--mantine-spacing-lg);
+}
+
+.points {
+	flex: 1;
+	color: #cfcfcf;
+}
+
+.link {
+	color: #f7a73a;
+	font-weight: 600;
+	word-break: break-all;
+}
+
+.galleryImage {
+	border: 1px solid #e5e5e5;
+	border-radius: var(--mantine-radius-sm);
+}
+
+/* Centre a lone last card in the 3-column layout */
+.projectGrid > :last-child:nth-child(3n + 1) {
+	@media (min-width: $mantine-breakpoint-lg) {
+		grid-column: 2;
+	}
+}

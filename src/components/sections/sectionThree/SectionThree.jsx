@@ -16,6 +16,12 @@ export const DATA = [
 			"Design, develop, & optimize user-friendly products with strategic data insights & compelling copywriting",
 	},
 	{
+		title: "Learning Management Systems (LMS)",
+		color: "#2F7D5B",
+		description:
+			"Setup, branding, hosting and support for e-learning platforms that help organisations train staff, students, agents and communities at scale",
+	},
+	{
 		title: "Business Strategy and Management",
 		color: "#26474E",
 		description:

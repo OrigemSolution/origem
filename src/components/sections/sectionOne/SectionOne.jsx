@@ -21,7 +21,7 @@ const SectionOne = () => {
 					<div className={classes.title}>
 						<Title c={"white"} className="headers" fw={600}>
 							Grow your business with {" "}	
-							<span style={{color: "#f7a73a"}}>Innovative Technology Solutions in Apps or Social Media</span>
+							<span style={{color: "#f7a73a"}}>Innovative Technology Solutions in Apps, Social Media and Learning Management Systems</span>
 						</Title>
 					</div>
 					<Center
@@ -32,7 +32,8 @@ const SectionOne = () => {
 							c={"white"}
 						>
 							Our innovative strategies and expert solutions ensure your brand stands out and thrives online.
-							Let us help you reach your audience, increase engagement, and drive success effortlessly.
+							From digital marketing to custom e-learning platforms, we help you reach your audience,
+							train your people, increase engagement, and drive success effortlessly.
 						</Text>
 					</Center>
 					<ContactModal
